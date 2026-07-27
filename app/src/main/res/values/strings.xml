@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TailorFlow</string>
+    <string name="tagline_management">TAILOR MANAGEMENT APP</string>
+    <string name="tagline_smart">SMART TAILORING PARTNER</string>
+    <string name="loading">LOADING…</string>
+    <string name="version">VERSION 1.0.0</string>
+    <string name="created_by">Created by Saif</string>
+
+    <string name="login_title">LOGIN</string>
+    <string name="username_hint">Username</string>
+    <string name="password_hint">Password</string>
+    <string name="remember_me">Remember Me</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="no_account">Don\'t have an account? </string>
+    <string name="sign_up">Sign Up</string>
+
+    <string name="signup_title">SIGN UP</string>
+    <string name="signup_subtitle">Create your account to get started</string>
+    <string name="full_name_hint">Full Name</string>
+    <string name="email_hint">Email Address</string>
+    <string name="phone_hint">Phone Number</string>
+    <string name="confirm_password_hint">Confirm Password</string>
+    <string name="agree_terms_prefix">I agree to the </string>
+    <string name="terms_of_service">Terms of Service</string>
+    <string name="and">and</string>
+    <string name="privacy_policy">Privacy Policy</string>
+    <string name="have_account">Already have an account? </string>
+    <string name="login_link">Login</string>
+
+    <string name="forgot_password_title">FORGOT PASSWORD?</string>
+    <string name="forgot_password_subtitle">Please enter your registered email address or phone number to receive a verification code.</string>
+    <string name="email_or_phone_hint">Email or Phone Number</string>
+    <string name="send_via_email">SEND VIA EMAIL</string>
+    <string name="back_to_login">BACK TO LOGIN</string>
+
+    <string name="verify_subtitle">Enter the verification code received and proceed to reset.</string>
+    <string name="didnt_receive">Didn\'t receive a code? </string>
+    <string name="resend">Resend (%1$ds)</string>
+    <string name="confirm">CONFIRM</string>
+
+    <string name="dashboard_subtitle">Here\'s what\'s happening today.</string>
+    <string name="welcome_format">Welcome, %1$s!</string>
+    <string name="stat_today_orders">Today\'s Orders</string>
+    <string name="stat_today_delivery">Today\'s Delivery</string>
+    <string name="stat_pending_orders">Pending Orders</string>
+    <string name="stat_ready_orders">Ready Orders</string>
+    <string name="total_customers">Total Customers</string>
+    <string name="vs_last_month">vs last month</string>
+    <string name="pending_amount">Pending Amount</string>
+    <string name="due_amount">Due Amount</string>
+    <string name="view_details">View Details</string>
+    <string name="quick_actions">Quick Actions</string>
+    <string name="new_order">New Order</string>
+    <string name="add_customer">Add Customer</string>
+    <string name="quick_measure">Quick Measure</string>
+    <string name="view_reports">View Reports</string>
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_orders">Orders</string>
+    <string name="nav_customers">Customers</string>
+    <string name="nav_reports">Reports</string>
+    <string name="nav_more">More</string>
+
+    <string name="customers_title">Customers</string>
+    <string name="customer_list">Customer List</string>
+
+    <string name="add_customer_heading">Add Customer</string>
+    <string name="add_customer_subtitle">Add new customer information.</string>
+    <string name="customer_information">Customer Information</string>
+    <string name="full_name_label">Full Name</string>
+    <string name="enter_full_name">Enter full name</string>
+    <string name="phone_number_label">Phone Number</string>
+    <string name="enter_phone_number">Enter phone number</string>
+    <string name="email_address_label">Email Address</string>
+    <string name="enter_email_address">Enter email address</string>
+    <string name="address_label">Address</string>
+    <string name="enter_address">Enter address</string>
+    <string name="occupation_label">Occupation</string>
+    <string name="enter_occupation">Enter occupation</string>
+    <string name="notes_label">Notes</string>
+    <string name="enter_notes">Enter notes (optional)</string>
+    <string name="save_customer">Save Customer</string>
+</resources>
